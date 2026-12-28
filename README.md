@@ -2,7 +2,7 @@
 
 강원특별자치도 원주시 흥업면 사제로 539(만종운전면허시험장 맞은편) 「하늘원 추모관 · 장례문화원(하늘원 메모리얼파크)」 공식 안내 웹사이트입니다.
 
-- 라이브: https://kiiwiifii-pixel.github.io/hanulwon/
+- 라이브: https://kiiwiifii-pixel.github.io/Hanulone/ (저장소 `kiiwiifii-pixel/Hanulone`, GitHub Pages `gh-pages` 브랜치 배포)
 - 구성: 정적 HTML / CSS / JS (외부 빌드 없음, GitHub Pages 배포)
 - 주요 내용: 시설 소개, 추모관 공간(일반실·종교실·특별실), 시립 봉안당 비교, 추모관 이용 안내·분양 절차, 장례문화원(빈소 3실·안치 10구·24시간), e하늘 신고가 기준 이용 요금, 오시는 길, 전화 상담 바로연결
 - 상담: 추모관 033-763-0999 · 24시간 장례식장 033-763-4444
